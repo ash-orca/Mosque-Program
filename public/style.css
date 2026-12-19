@@ -1,0 +1,74 @@
+:root{
+  --bg:#edf3ef; --card:#fbfdfc; --ink:#12231f; --muted:#566a62; --line:#cfe0d8;
+  --deep:#0b3d3a; --deep2:#0f524d; --saffron:#e3a21a; --saffron-ink:#8a5d00;
+  --lecture:#3d4fa3; --quran:#17805f; --lesson:#9a5a14; --announce:#b0345a;
+  /* khatim (8-point star) lattice, the one decorative gesture */
+  --lattice:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.075'%3E%3Crect x='11' y='11' width='34' height='34'/%3E%3Crect x='11' y='11' width='34' height='34' transform='rotate(45 28 28)'/%3E%3C/g%3E%3C/svg%3E");
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0a1512; --card:#12211d; --ink:#e6efea; --muted:#93a89f; --line:#243832; --saffron-ink:#e3a21a;
+    --lecture:#9aa8f2; --quran:#4fcaa1; --lesson:#e2a766; --announce:#f08aa9}
+}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{font-family:"IBM Plex Sans Arabic",system-ui,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;font-size:16px;padding-bottom:env(safe-area-inset-bottom)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--saffron);outline-offset:2px}
+
+/* hero = today */
+.hero{--card:#f7fbf9;--ink:#12231f;--muted:#566a62;--line:#cfe0d8;
+  --lecture:#3d4fa3;--quran:#17805f;--lesson:#9a5a14;--announce:#b0345a;
+  color:#f3f8f5;background:var(--deep) var(--lattice);border-radius:0 0 26px 26px;
+  padding:calc(env(safe-area-inset-top) + 12px) 16px 26px}
+.hero>*{max-width:640px;margin-inline:auto}
+.bar{display:flex;align-items:center;justify-content:space-between}
+.brand{font-family:"Reem Kufi",sans-serif;font-size:1.3rem;display:flex;align-items:baseline;gap:8px}
+.brand span{font-size:.85rem;opacity:.7}
+.icon-btn{width:44px;height:44px;border-radius:50%;border:1px solid #ffffff33;background:#ffffff14;color:#fff;display:grid;place-items:center;cursor:pointer}
+.icon-btn.spin svg{animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(-360deg)}}
+.updated{font-size:.8rem;opacity:.75;margin-top:-4px}
+.today-head{margin:20px 0 14px}
+.today-head h2{font-family:"Reem Kufi",sans-serif;font-weight:600;font-size:2.3rem;line-height:1.25}
+.today-head .date{color:var(--saffron);font-weight:600}
+
+/* cards */
+.stack{display:grid;gap:10px}
+.card{display:block;position:relative;background:var(--card);color:var(--ink);text-decoration:none;
+  border:1px solid var(--line);border-inline-start:4px solid var(--c);border-radius:10px;padding:11px 14px 12px}
+.card.lecture{--c:var(--lecture)} .card.quran{--c:var(--quran)}
+.card.lesson{--c:var(--lesson)}   .card.announce{--c:var(--announce)}
+.card.fresh{outline:2px solid var(--saffron);outline-offset:-1px}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:.82rem}
+.cat{color:var(--c);font-weight:600}
+.date-s{color:var(--muted)}
+.card h3{font-size:1.06rem;font-weight:600;line-height:1.5;margin:2px 0}
+.time{display:flex;align-items:center;gap:6px;color:var(--ink);font-size:.92rem;font-weight:500}
+.time svg{flex:none;color:var(--c)}
+.desc{font-size:.9rem;color:var(--muted);margin-top:2px}
+.more{display:inline-block;margin-top:6px;font-size:.82rem;color:var(--c);font-weight:600}
+.badge{font-size:.72rem;font-weight:600;line-height:1.7;padding:0 9px;border-radius:99px}
+.badge.live{background:#d92d2d1f;color:#c21f1f}
+.badge.new{background:var(--saffron);color:#2b1d00}
+.badge.chg{border:1px solid var(--saffron);color:var(--saffron-ink)}
+.empty{color:var(--muted);padding:14px 4px}
+.hero .empty{color:#f3f8f5;opacity:.85;padding:4px 0}
+
+/* body */
+main{max-width:640px;margin:0 auto;padding:6px 16px 40px}
+.sec-title{font-size:1.2rem;font-weight:700;margin:26px 0 10px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:40px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:.92rem;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--deep2);border-color:var(--deep2);color:#fff}
+.day{display:flex;align-items:center;gap:10px;margin:20px 0 8px;font-family:"Reem Kufi",sans-serif;font-weight:600;font-size:1.2rem}
+.day::after{content:"";flex:1;height:1px;background:var(--line)}
+.day em{font-style:normal;font-family:"IBM Plex Sans Arabic",sans-serif;font-size:.75rem;font-weight:600;background:var(--saffron);color:#2b1d00;border-radius:99px;padding:0 10px}
+.foot{margin-top:34px;font-size:.8rem;color:var(--muted)}
+.foot p+p{margin-top:4px}
+
+#toast{position:fixed;inset-inline:16px;bottom:calc(env(safe-area-inset-bottom) + 18px);margin-inline:auto;max-width:360px;text-align:center;
+  background:var(--deep);color:#fff;border-radius:12px;padding:10px 14px;font-size:.92rem;opacity:0;transform:translateY(12px);pointer-events:none;transition:.25s}
+#toast.show{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.icon-btn.spin svg{animation:none}#toast{transition:none}}
