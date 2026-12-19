@@ -1,0 +1,260 @@
+{
+  "source": "https://www.mosquee-mirail-toulouse.fr/programme-de-la-semaine/",
+  "checkedAt": "2026-12-19T15:38:53.987Z",
+  "updatedAt": "2026-12-19T15:38:53.987Z",
+  "events": [
+    {
+      "id": "1-l-islam-au-quotidien",
+      "day": 1,
+      "category": "lecture",
+      "live": true,
+      "title_fr": "L'islam au quotidien",
+      "desc_fr": "Une émission qui traite des problématiques quotidiennes des musulmans sous forme de questions / réponses",
+      "time_fr": "Les horaires et les thèmes vous seront communiqués sur nos réseaux sociaux",
+      "title_ar": "الإسلام في الحياة اليومية",
+      "desc_ar": "برنامج يتناول قضايا المسلمين اليومية في صورة أسئلة وأجوبة",
+      "time": {
+        "all": "المواعيد والمواضيع تُعلن عبر صفحات المسجد على مواقع التواصل"
+      },
+      "hash": "2362e61281",
+      "firstSeen": null,
+      "changedAt": null
+    },
+    {
+      "id": "2-cours-de-dogme",
+      "day": 2,
+      "category": "lesson",
+      "live": false,
+      "title_fr": "Cours de dogme",
+      "desc_fr": "Cours traitant des sujets relatifs à la foi et au dogme en Islam",
+      "time_fr": "Heure d'hiver : après icha | Heure d'été : entre maghrib et Icha",
+      "title_ar": "درس العقيدة",
+      "desc_ar": "درس يتناول مسائل الإيمان والعقيدة في الإسلام",
+      "time": {
+        "winter": "بعد العشاء",
+        "summer": "بين المغرب والعشاء"
+      },
+      "hash": "6b937df3e3",
+      "firstSeen": null,
+      "changedAt": null
+    },
+    {
+      "id": "3-la-medecine-des-coeurs",
+      "day": 3,
+      "category": "lecture",
+      "live": true,
+      "title_fr": "La médecine des cœurs",
+      "desc_fr": "Identifier les maladies du cœur pour les soigner",
+      "time_fr": "Les horaires et les thèmes vous seront communiqués sur nos réseaux sociaux",
+      "title_ar": "طب القلوب",
+      "desc_ar": "التعرّف على أمراض القلوب من أجل علاجها",
+      "time": {
+        "all": "المواعيد والمواضيع تُعلن عبر صفحات المسجد على مواقع التواصل"
+      },
+      "hash": "572068f2ee",
+      "firstSeen": null,
+      "changedAt": null
+    },
+    {
+      "id": "3-tajwid",
+      "day": 3,
+      "category": "quran",
+      "live": false,
+      "title_fr": "Tajwid",
+      "desc_fr": "Apprentissage des règles de lecture du Coran",
+      "time_fr": "Heure d'hiver : après icha | Heure d'été : entre maghrib et Icha",
+      "title_ar": "التجويد",
+      "desc_ar": "تعلّم أحكام قراءة القرآن الكريم",
+      "time": {
+        "winter": "بعد العشاء",
+        "summer": "بين المغرب والعشاء"
+      },
+      "hash": "05e58426eb",
+      "firstSeen": null,
+      "changedAt": null
+    },
+    {
+      "id": "5-islam-savoir-et-cultures",
+      "day": 5,
+      "category": "lecture",
+      "live": true,
+      "title_fr": "Islam, savoir et cultures",
+      "desc_fr": "Exposé sur les notions fondamentales de l'islam suivi d'échanges libres par téléphone",
+      "time_fr": "Les horaires et les thèmes vous seront communiqués sur nos réseaux sociaux",
+      "title_ar": "الإسلام: معرفة وثقافات",
+      "desc_ar": "عرض حول المفاهيم الأساسية في الإسلام، يعقبه نقاش مفتوح عبر الهاتف",
+      "time": {
+        "all": "المواعيد والمواضيع تُعلن عبر صفحات المسجد على مواقع التواصل"
+      },
+      "hash": "d5af58e0b3",
+      "firstSeen": null,
+      "changedAt": null
+    },
+    {
+      "id": "5-les-adorations-du-coeur",
+      "day": 5,
+      "category": "lesson",
+      "live": false,
+      "title_fr": "Les adorations du cœur",
+      "desc_fr": "Cours sur la spiritualité musulmane qui traitent de l'essence de l'adoration",
+      "time_fr": "Entre maghrib et Icha",
+      "title_ar": "عبادات القلب",
+      "desc_ar": "دروس في الروحانية الإسلامية تتناول جوهر العبادة",
+      "time": {
+        "all": "بين المغرب والعشاء"
+      },
+      "hash": "48cb650cf7",
+      "firstSeen": null,
+      "changedAt": null
+    },
+    {
+      "id": "6-tafsir",
+      "day": 6,
+      "category": "quran",
+      "live": false,
+      "title_fr": "Tafsir",
+      "desc_fr": "Explication (tafsir) de versets du Coran et de hadiths choisis",
+      "time_fr": "Entre dohr et asr",
+      "title_ar": "التفسير",
+      "desc_ar": "شرح (تفسير) لآيات من القرآن الكريم وأحاديث مختارة",
+      "time": {
+        "all": "بين الظهر والعصر"
+      },
+      "hash": "382269d1da",
+      "firstSeen": null,
+      "changedAt": null
+    },
+    {
+      "id": "7-decouverte-de-l-islam",
+      "day": 7,
+      "category": "lesson",
+      "live": false,
+      "title_fr": "Découverte de l'islam",
+      "desc_fr": "Explication des piliers et articles de foi de l'islam pour les novices suivie de questions / réponses",
+      "time_fr": "Entre dohr et asr",
+      "title_ar": "التعرّف على الإسلام",
+      "desc_ar": "شرح أركان الإسلام وأركان الإيمان للمبتدئين، يعقبه أسئلة وأجوبة",
+      "time": {
+        "all": "بين الظهر والعصر"
+      },
+      "hash": "c1222dfa16",
+      "firstSeen": null,
+      "changedAt": null
+    },
+    {
+      "id": "7-comprendre-la-priere",
+      "day": 7,
+      "category": "lesson",
+      "live": false,
+      "title_fr": "Comprendre la prière",
+      "desc_fr": "Explication des piliers et Sounna de la prière",
+      "time_fr": "Entre maghrib et Icha",
+      "title_ar": "فهم الصلاة",
+      "desc_ar": "شرح أركان الصلاة وسننها",
+      "time": {
+        "all": "بين المغرب والعشاء"
+      },
+      "hash": "185f3beac7",
+      "firstSeen": null,
+      "changedAt": null
+    }
+  ],
+  "news": [
+    {
+      "id": "https://www.mosquee-mirail-toulouse.fr/sacrifice-aid-al-adha-2027-toulouse/",
+      "url": "https://www.mosquee-mirail-toulouse.fr/sacrifice-aid-al-adha-2027-toulouse/",
+      "date": "2026-12-09T10:10:13.000Z",
+      "category": "announce",
+      "tag_ar": "خبر",
+      "title_fr": "Sacrifice de l'Aïd al-Adha 2027 à Toulouse : sondage",
+      "summary_fr": "La Coordination Musulmane de l'Agglomération Toulousaine souhaite organiser le sacrifice de l'Aïd al-Adha 2027. Pour lancer ce projet, elle a besoin de savoir combien de personnes seraient intéressées : répondez au…",
+      "title_ar": "أضحية عيد الأضحى 2027 في تولوز: استطلاع للرأي",
+      "summary_ar": "ترغب التنسيقية الإسلامية في تجمع تولوز في تنظيم ذبيحة عيد الأضحى لعام 2027. ولبدء هذا المشروع، تحتاج إلى معرفة عدد الأشخاص الذين قد يكونون مهتمين: أجب على...",
+      "firstSeen": null
+    },
+    {
+      "id": "https://www.mosquee-mirail-toulouse.fr/hajj-2027-reunion-information-toulouse/",
+      "url": "https://www.mosquee-mirail-toulouse.fr/hajj-2027-reunion-information-toulouse/",
+      "date": "2026-11-30T10:48:25.000Z",
+      "category": "announce",
+      "tag_ar": "خبر",
+      "title_fr": "Hajj 2027 : réunion d'information à la Mosquée du Mirail le 6 décembre",
+      "summary_fr": "Inscriptions sur Nusuk, préparation, accompagnement : la Mosquée du Mirail de Toulouse organise une réunion d'information sur le Hajj 2027, le dimanche 6 décembre à partir de 16 h. Entrée libre et gratuite",
+      "title_ar": "الحج 2027: اجتماع إعلامي في مسجد ميراي في 6 ديسمبر",
+      "summary_ar": "التسجيل على منصة \"نُسُك\"، والتحضير، والمرافقة: ينظم مسجد الميراي في تولوز اجتماعًا إعلاميًا حول فريضة الحج لعام 2027، يوم الأحد 6 ديسمبر/كانون الأول ابتداءً من الساعة 4 عصرًا. الدخول متاح ومجاني للجميع.",
+      "firstSeen": null
+    },
+    {
+      "id": "https://www.mosquee-mirail-toulouse.fr/conference-islam-toulouse-fethallah-otmani/",
+      "url": "https://www.mosquee-mirail-toulouse.fr/conference-islam-toulouse-fethallah-otmani/",
+      "date": "2026-11-21T07:56:09.000Z",
+      "category": "lecture",
+      "tag_ar": "محاضرة",
+      "title_fr": "L'islam n'est pas toujours ce que nous croyons",
+      "summary_fr": "Les 28 et 29 novembre, Fethallah Otmani anime deux conférences à la Mosquée du Mirail pour partir de nos contradictions au quotidien et revenir à l'essentiel de l'islam, à la lumière du Coran",
+      "title_ar": "الإسلام ليس دائمًا ما نعتقده",
+      "summary_ar": "في يومي 28 و29 نوفمبر، سيُلقي فتح الله عثماني محاضرتين في مسجد ميراي للانطلاق من تناقضاتنا اليومية والعودة إلى جوهر الإسلام، في ضوء القرآن الكريم.",
+      "firstSeen": null
+    },
+    {
+      "id": "https://www.mosquee-mirail-toulouse.fr/don-du-sang-mosquee-mirail-toulouse-novembre-2026/",
+      "url": "https://www.mosquee-mirail-toulouse.fr/don-du-sang-mosquee-mirail-toulouse-novembre-2026/",
+      "date": "2026-11-03T10:07:15.000Z",
+      "category": "announce",
+      "tag_ar": "خبر",
+      "title_fr": "Don du sang à la Mosquée du Mirail : 19e collecte",
+      "summary_fr": "En Occitanie, 1 000 dons sont nécessaires chaque jour pour répondre aux besoins médicaux urgents. Le vendredi 13 novembre 2026, de 14h à 19h,",
+      "title_ar": "التبرع بالدم في مسجد ميراي: الحملة التاسعة عشرة",
+      "summary_ar": "في أوكسيتاني، هناك حاجة إلى 1000 تبرع يوميًا لتلبية الاحتياجات الطبية العاجلة. يوم الجمعة 13 نوفمبر 2026، من الساعة 2 ظهرًا حتى الساعة 7 مساءً،",
+      "firstSeen": null
+    },
+    {
+      "id": "https://www.mosquee-mirail-toulouse.fr/conference-mosquees-du-monde-toulouse/",
+      "url": "https://www.mosquee-mirail-toulouse.fr/conference-mosquees-du-monde-toulouse/",
+      "date": "2026-10-19T07:38:57.000Z",
+      "category": "lecture",
+      "tag_ar": "محاضرة",
+      "title_fr": "Mosquées du monde architecture et ornement",
+      "summary_fr": "Samedi 24 octobre à 14h30, découvrez ou redécouvrez l'exposition « Mosquées du monde » sous la forme d'une conférence à la Mosquée du Mirail. Entrée libre",
+      "title_ar": "المساجد في العالم: العمارة والزخرفة",
+      "summary_ar": "يوم السبت 24 أكتوبر الساعة 2:30 مساءً، اكتشف أو أعد اكتشاف معرض \"مساجد العالم\" في شكل محاضرة في مسجد ميراي. الدخول مجاني",
+      "firstSeen": null
+    },
+    {
+      "id": "https://www.mosquee-mirail-toulouse.fr/don-du-sang-18e-edition/",
+      "url": "https://www.mosquee-mirail-toulouse.fr/don-du-sang-18e-edition/",
+      "date": "2026-09-29T10:52:02.000Z",
+      "category": "announce",
+      "tag_ar": "خبر",
+      "title_fr": "Don du Sang, 18e édition",
+      "summary_fr": "Le vendredi 9 octobre 2026, la Mosquée du Mirail organise sa dix-huitième collecte de sang en partenariat avec l'Établissement français du sang Occitanie",
+      "title_ar": "التبرع بالدم، النسخة الثامنة عشرة",
+      "summary_ar": "يوم الجمعة 9 أكتوبر 2026، ينظم مسجد ميراي حملته الثامنة عشرة للتبرع بالدم بالشراكة مع المؤسسة الفرنسية للدم في أوكسيتاني.",
+      "firstSeen": null
+    },
+    {
+      "id": "https://www.mosquee-mirail-toulouse.fr/testament-en-islam-conference/",
+      "url": "https://www.mosquee-mirail-toulouse.fr/testament-en-islam-conference/",
+      "date": "2026-09-21T09:31:08.000Z",
+      "category": "announce",
+      "tag_ar": "خبر",
+      "title_fr": "Argent dans le couple & testament : anticiper pour préserver sa famille",
+      "summary_fr": "Les questions d'argent au sein du couple sont essentielles, et pourtant rarement abordées sereinement",
+      "title_ar": "المال في العلاقة الزوجية والوصية: التخطيط مسبقًا لحماية الأسرة",
+      "summary_ar": "تُعد المسائل المالية داخل العلاقة الزوجية أمورًا أساسية، ومع ذلك نادرًا ما تُناقش بهدوء.",
+      "firstSeen": null
+    },
+    {
+      "id": "https://www.mosquee-mirail-toulouse.fr/journees-patrimoine-2026-mosquee-mirail/",
+      "url": "https://www.mosquee-mirail-toulouse.fr/journees-patrimoine-2026-mosquee-mirail/",
+      "date": "2026-09-08T16:26:37.000Z",
+      "category": "announce",
+      "tag_ar": "خبر",
+      "title_fr": "La Mosquée du Mirail participe aux Journées européennes du patrimoine",
+      "summary_fr": "Les samedi 19 et dimanche 20 septembre 2026, la mosquée ouvre ses portes et présente « Mosquées du monde, architecture et ornement », une exposition entièrement réalisée en interne",
+      "title_ar": "يشارك مسجد ميراي في الأيام الأوروبية للتراث",
+      "summary_ar": "يومي السبت 19 والأحد 20 سبتمبر 2026، يفتح المسجد أبوابه ويقدم \"مساجد العالم، العمارة والزخرفة\"، وهو معرض تم إعداده بالكامل داخليًا.",
+      "firstSeen": null
+    }
+  ]
+}
