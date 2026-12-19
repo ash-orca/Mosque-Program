@@ -1,0 +1,12 @@
+{
+  "name": "mosque-program",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scrape": "node scripts/scrape.mjs",
+    "serve": "npx --yes serve public"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}
