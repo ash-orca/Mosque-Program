@@ -1,7 +1,7 @@
 {
   "source": "https://www.mosquee-mirail-toulouse.fr/programme-de-la-semaine/",
-  "checkedAt": "2026-12-19T15:38:53.987Z",
-  "updatedAt": "2026-12-19T15:38:53.987Z",
+  "checkedAt": "2026-12-28T22:36:13.179Z",
+  "updatedAt": "2026-12-28T22:36:13.179Z",
   "events": [
     {
       "id": "1-l-islam-au-quotidien",
@@ -161,6 +161,18 @@
   ],
   "news": [
     {
+      "id": "https://www.mosquee-mirail-toulouse.fr/hajj-2027-pre-inscription-toulouse/",
+      "url": "https://www.mosquee-mirail-toulouse.fr/hajj-2027-pre-inscription-toulouse/",
+      "date": "2026-12-28T14:54:01.000Z",
+      "category": "announce",
+      "tag_ar": "خبر",
+      "title_fr": "Hajj 2027 : les pré-inscriptions sont ouvertes à la Mosquée du Mirail",
+      "summary_fr": "Vous souhaitez accomplir le Hajj en 2027, insha'Allah ? Pré-inscrivez-vous auprès de la mosquée pour être accompagné dans vos démarches sur Nusuk Hajj",
+      "title_ar": "الحج 2027: فتح باب التسجيل المسبق في مسجد ميراي",
+      "summary_ar": "هل ترغبون في أداء فريضة الحج في عام 2027، إن شاء الله؟ سجّلوا مسبقًا في المسجد للحصول على المساعدة في إجراءاتكم على منصة \"نُسُك للحج\"",
+      "firstSeen": "2026-12-28T22:36:13.179Z"
+    },
+    {
       "id": "https://www.mosquee-mirail-toulouse.fr/sacrifice-aid-al-adha-2027-toulouse/",
       "url": "https://www.mosquee-mirail-toulouse.fr/sacrifice-aid-al-adha-2027-toulouse/",
       "date": "2026-12-09T10:10:13.000Z",
@@ -242,18 +254,6 @@
       "summary_fr": "Les questions d'argent au sein du couple sont essentielles, et pourtant rarement abordées sereinement",
       "title_ar": "المال في العلاقة الزوجية والوصية: التخطيط مسبقًا لحماية الأسرة",
       "summary_ar": "تُعد المسائل المالية داخل العلاقة الزوجية أمورًا أساسية، ومع ذلك نادرًا ما تُناقش بهدوء.",
-      "firstSeen": null
-    },
-    {
-      "id": "https://www.mosquee-mirail-toulouse.fr/journees-patrimoine-2026-mosquee-mirail/",
-      "url": "https://www.mosquee-mirail-toulouse.fr/journees-patrimoine-2026-mosquee-mirail/",
-      "date": "2026-09-08T16:26:37.000Z",
-      "category": "announce",
-      "tag_ar": "خبر",
-      "title_fr": "La Mosquée du Mirail participe aux Journées européennes du patrimoine",
-      "summary_fr": "Les samedi 19 et dimanche 20 septembre 2026, la mosquée ouvre ses portes et présente « Mosquées du monde, architecture et ornement », une exposition entièrement réalisée en interne",
-      "title_ar": "يشارك مسجد ميراي في الأيام الأوروبية للتراث",
-      "summary_ar": "يومي السبت 19 والأحد 20 سبتمبر 2026، يفتح المسجد أبوابه ويقدم \"مساجد العالم، العمارة والزخرفة\"، وهو معرض تم إعداده بالكامل داخليًا.",
       "firstSeen": null
     }
   ]
